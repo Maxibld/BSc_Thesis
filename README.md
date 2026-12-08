@@ -47,6 +47,12 @@ The numerical work was developed in Python using QuTiP.
 Additional dependencies and instructions are provided
 alongside the computational files.
 
+## Selected results
+
+### Fidelity distribution
+
+![Fidelity distribution](final_image.png)
+
 ## Acknowledgements
 
 We thank Florian Mintert and Nguyen Le for their supervision
